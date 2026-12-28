@@ -2,6 +2,8 @@
 
 A wavetable synthesizer written in Rust using Iced, CPAL (PipeWire), and MIDI (`midir`).
 
+![Muzoink System 1](assets/screenshot.png)
+
 ## Overview
 
 - 15 built-in 4-frame wavetables across three families:

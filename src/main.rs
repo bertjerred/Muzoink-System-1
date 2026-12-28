@@ -686,7 +686,7 @@ impl MuzoinkS1 {
                         ..Font::DEFAULT
                     })
                     .color(TITLE_TEXT),
-                text("GLASS • ORGANIC • CRYSTAL • WAVETABLE • TAPE ECHO • CANYON REVERB")
+                text("EXPANSE • ORGANIC • CRYSTAL • WAVETABLE • TAPE ECHO • CANYON REVERB")
                     .size(10)
                     .color(SUBTITLE_TEXT),
             ]
